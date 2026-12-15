@@ -90,6 +90,7 @@ ul, ol { padding: 0; list-style: none; }
   padding-block: 14px;
 }
 .logo { font-family: var(--display); font-size: 22px; font-weight: 800; text-decoration: none; }
+.logo-dot { display: inline-block; width: .17em; height: .17em; margin-inline: .05em; border-radius: 50%; background: #317BF9; vertical-align: baseline; }
 .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 32px; font-size: 15px; font-weight: 500; }
 .site-nav a:not(.btn) { padding-block: 10px; text-decoration: none; }
 
